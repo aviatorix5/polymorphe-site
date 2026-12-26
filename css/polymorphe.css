@@ -1109,9 +1109,13 @@ body.ro-modal-open { overflow: hidden; }
   .ag-page .ro-cred { padding: 12px; }
   .ag-page .ro-cred.span4 { grid-column: 1 / -1; }
 }
-/* ANDRO-GYNE : photos moins hautes sur ordinateur */
-@media (min-width: 900px) {
-  .ag-page .ro-dyptic img, .ag-page .ro-tryptic img { height: 62vh; aspect-ratio: auto; object-fit: cover; object-position: center 25%; }
-}
 .ag-tl li::after, .ag-tl li:nth-child(even)::after { background: currentColor; border-color: currentColor; box-shadow: none; }
 .ag-tl .ag-mh { margin-bottom: 32px; }
+/* photos entières, sans recadrage */
+.ro-image, .ro-image.wide { height: auto; max-height: none; aspect-ratio: auto; }
+.ro-image img, .ro-image.wide img { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; margin: 0 auto; }
+.ro-image img.portrait, .ro-image.wide img.portrait { width: auto; max-width: 100%; max-height: 92vh; }
+.ro-dyptic, .ro-tryptic, .ag-page .ro-tryptic { display: flex; align-items: flex-start; gap: 1px; }
+.ro-dyptic img, .ro-tryptic img { flex-basis: 0; flex-shrink: 1; min-width: 0; width: 0; height: auto; aspect-ratio: auto; object-fit: contain; }
+.ag-bloc.closing > summary::after { content: "+"; }
+.ag-more.closing > summary::after { content: "+"; }
