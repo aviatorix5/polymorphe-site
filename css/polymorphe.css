@@ -995,3 +995,123 @@ body.ro-modal-open { overflow: hidden; }
 @media (max-width: 760px) {
   .ro-nav-hamburger { display: flex; }
 }
+
+/* ANDRO-GYNE */
+.ag-h { font-size: 12px; letter-spacing: .24em; text-transform: uppercase; font-weight: 600; margin: 2.4em 0 1em; }
+.ag-h:first-child { margin-top: 0; }
+.ag-team { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 32px; padding: 32px var(--pad-x); }
+.ag-person { margin: 0; }
+.ag-person img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+.ag-person figcaption { padding-top: 14px; font-size: 14px; line-height: 1.55; }
+.ag-person strong { display: block; font-weight: 600; }
+.ag-person em { display: block; color: var(--mute); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; margin: 4px 0 10px; }
+@media (max-width: 900px) { .ro-cred.span4 { grid-column: 1 / -1; } }
+@media (max-width: 540px) {
+  .ro-cred.span2, .ro-cred.span4 { grid-column: 1 / -1; }
+  .ro-proj-title-wrap { flex-wrap: wrap; }
+  .ro-cred .val, .ro-cred .val a { overflow-wrap: anywhere; }
+}
+.ag-person figcaption, .ag-person figcaption p { text-transform: none; letter-spacing: normal; }
+.ag-team ~ .ro-credits-grid { margin: 0; }
+.ag-team + * { margin-top: 0; }
+.ag-cal .ro-cv-head, .ag-cal .ro-cv-row { padding-left: var(--pad-x); padding-right: var(--pad-x); }
+@media (max-width: 540px) { .ro-proj-title-wrap { flex-direction: column; align-items: flex-start; gap: 16px; } .ro-proj-meta { text-align: left; } }
+
+.ag-solo { text-align: center; }
+.ag-solo img { display: block; margin: 0 auto; max-width: 100%; max-height: 92vh; width: auto; height: auto; }
+.ag-people .ro-credits-head { justify-content: center; text-align: center; grid-template-columns: 1fr; }
+.ag-people .ag-team { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px 24px; }
+.ag-people .ag-person { flex: 0 0 210px; }
+.ag-people figcaption { text-align: center; }
+@media (max-width: 540px) { .ag-people .ag-person { flex-basis: 100%; max-width: 300px; } }
+.ag-people .ag-team { padding-left: 16px; padding-right: 16px; }
+.ag-people .ag-person { flex-basis: 190px; }
+@media (min-width: 541px) and (max-width: 1150px) { .ag-people .ag-team { max-width: 680px; margin: 0 auto; } }
+@media (max-width: 540px) { .ag-people .ag-person { flex-basis: 100%; max-width: 300px; } }
+
+/* ANDRO-GYNE : lecture */
+.ro-text.ag-mag { display: block; padding: 88px var(--pad-x); }
+.ag-mh { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; margin-bottom: 48px; }
+.ag-mh h2 { margin: 0; font-size: clamp(28px, 4vw, 46px); font-weight: 500; line-height: 1.1; }
+.ag-num { font-size: 11px; letter-spacing: .24em; opacity: .55; }
+.ag-quote { margin: 0 auto 64px; max-width: 30ch; text-align: center; font-size: clamp(21px, 2.4vw, 30px); line-height: 1.4; font-style: italic; }
+.ag-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 64px; max-width: 1040px; margin: 0 auto; }
+.ag-bloc { border-top: 1px solid currentColor; padding-top: 18px; }
+.ag-mag .ag-bloc .ag-h { margin: 0 0 14px; font-size: 21px; line-height: 1.3; letter-spacing: 0; text-transform: none; font-weight: 600; }
+.ag-mag .ag-bloc p, .ag-intro p, .ag-script p { font-size: 16px; line-height: 1.72; margin: 0 0 1em; }
+.ag-intro { max-width: 1040px; margin: 0 auto 40px; text-align: center; }
+.ag-std .ag-bloc:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 32px); justify-self: center; }
+.ag-syn .ag-grid { grid-template-columns: 1fr 1.4fr 1fr; gap: 40px; max-width: 1180px; }
+.ag-script { max-width: 620px; margin: 0 auto; }
+.ag-script p b { display: block; font-size: 11px; letter-spacing: .24em; opacity: .6; }
+@media (max-width: 900px) {
+  .ag-grid, .ag-syn .ag-grid { grid-template-columns: 1fr; gap: 36px; max-width: 620px; }
+  .ag-std .ag-bloc:last-child:nth-child(odd) { width: auto; justify-self: stretch; }
+  .ro-text.ag-mag { padding-top: 56px; padding-bottom: 56px; }
+}
+/* frise */
+.ag-tl { padding: 88px var(--pad-x); border-top: 1px solid var(--rule); }
+.ag-tl ol { list-style: none; margin: 0 auto; padding: 0; max-width: 900px; position: relative; }
+.ag-tl ol::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: currentColor; opacity: .3; }
+.ag-tl li { position: relative; width: 50%; box-sizing: border-box; padding: 0 36px 32px 0; text-align: right; }
+.ag-tl li:nth-child(even) { margin-left: 50%; padding: 0 0 32px 36px; text-align: left; }
+.ag-tl li::after { content: ""; position: absolute; top: 4px; right: -7px; width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; border: 2px solid currentColor; background: #0a0a0a; }
+.ag-tl li:nth-child(even)::after { right: auto; left: -7px; }
+.ag-date { display: block; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 6px; }
+.ag-card strong { display: block; font-size: 18px; font-weight: 600; }
+.ag-card p { margin: 4px 0 0; font-size: 14px; line-height: 1.55; }
+@media (max-width: 700px) {
+  .ag-tl ol::before { left: 6px; }
+  .ag-tl li, .ag-tl li:nth-child(even) { width: auto; margin: 0; padding: 0 0 28px 32px; text-align: left; }
+  .ag-tl li::after, .ag-tl li:nth-child(even)::after { left: -1px; right: auto; }
+}
+.ag-mag .ag-bloc p, .ag-intro p, .ag-script p, .ag-quote, .ag-card p, .ag-card strong { text-transform: none; letter-spacing: normal; }
+.ag-mag .ag-bloc p { text-align: left; }
+.ag-quote cite { display: block; margin-top: 18px; font-size: 12px; font-style: normal; letter-spacing: .24em; text-transform: uppercase; opacity: .6; }
+
+/* ANDRO-GYNE : page compacte */
+.ro-text.ag-mag, .ag-tl { padding-top: 48px; padding-bottom: 48px; }
+.ag-mh { margin-bottom: 24px; gap: 6px; }
+.ag-mh h2 { font-size: clamp(24px, 3vw, 36px); }
+.ag-quote { margin-bottom: 28px; font-size: clamp(18px, 1.9vw, 24px); max-width: 38ch; }
+.ag-grid, .ag-syn .ag-grid { display: block; max-width: 720px; }
+.ag-bloc { border-top: 1px solid currentColor; padding: 0; }
+.ag-std .ag-bloc:last-child:nth-child(odd) { width: auto; }
+.ag-bloc summary, .ag-more summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; }
+.ag-mag summary::-webkit-details-marker, .ag-bio summary::-webkit-details-marker { display: none; }
+.ag-bloc summary::after, .ag-more summary::after { content: "+"; font-size: 24px; font-weight: 300; line-height: 1; }
+.ag-bloc[open] > summary::after, .ag-more[open] > summary::after { content: "\2212"; }
+.ag-mag .ag-bloc .ag-h { margin: 0; font-size: 17px; }
+.ag-intro { margin-bottom: 20px; }
+.ag-more { border-block: 1px solid currentColor; text-transform: none; }
+.ag-all { text-align: center; padding: 20px 0 0; }
+.ag-all button { background: none; color: inherit; border: 1px solid currentColor; border-radius: 30px; padding: 10px 22px; font: inherit; font-size: 12px; cursor: pointer; }
+.ag-all button .c, .ag-all button.open .o { display: none; }
+.ag-all button.open .c { display: inline; }
+.ag-bio summary { cursor: pointer; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; text-decoration: underline; list-style: none; }
+.ag-solo img { max-height: 70vh; }
+/* frise horizontale */
+.ag-tl ol { display: flex; max-width: 100%; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 12px; position: relative; }
+.ag-tl ol::before { display: none; }
+.ag-tl li, .ag-tl li:nth-child(even) { flex: 0 0 210px; width: auto; margin: 0; padding: 30px 16px 0 0; text-align: left; scroll-snap-align: start; }
+.ag-tl li::before { content: ""; position: absolute; top: 6px; left: 0; right: 0; height: 1px; background: currentColor; opacity: .3; }
+.ag-tl li::after, .ag-tl li:nth-child(even)::after { top: 0; left: 0; right: auto; }
+/* ANDRO-GYNE : compact sur téléphone */
+@media (max-width: 540px) {
+  .ag-people .ag-team { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 10px; padding: 16px; }
+  .ag-people .ag-person { flex: 0 0 calc(33.333% - 7px); width: auto; max-width: none; text-align: center; }
+  .ag-people .ag-person:has(details[open]) { flex-basis: 100%; }
+  .ag-people .ag-person:has(details[open]) img { width: 50%; margin: 0 auto; }
+  .ag-person figcaption { font-size: 12px; padding-top: 8px; }
+  .ag-person em { letter-spacing: .08em; font-size: 9px; }
+  .ag-page .ro-tryptic { grid-template-columns: repeat(3, 1fr); }
+  .ag-page .ro-credits-grid { grid-template-columns: 1fr 1fr; }
+  .ag-page .ro-cred { padding: 12px; }
+  .ag-page .ro-cred.span4 { grid-column: 1 / -1; }
+}
+/* ANDRO-GYNE : photos moins hautes sur ordinateur */
+@media (min-width: 900px) {
+  .ag-page .ro-dyptic img, .ag-page .ro-tryptic img { height: 62vh; aspect-ratio: auto; object-fit: cover; object-position: center 25%; }
+}
+.ag-tl li::after, .ag-tl li:nth-child(even)::after { background: currentColor; border-color: currentColor; box-shadow: none; }
+.ag-tl .ag-mh { margin-bottom: 32px; }
