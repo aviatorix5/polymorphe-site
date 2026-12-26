@@ -92,16 +92,7 @@
 <button data-lang-btn="en">EN</button>
 </div>
 </nav>
-<script>
-(function(){function set(d,open){var body=d.querySelector('.ag-fold-body');
-if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!body.animate){d.open=open;return;}
-var from=d.open?body.getBoundingClientRect().height:0;if(d.anim)d.anim.cancel();if(open)d.open=true;
-var to=open?body.scrollHeight:0;body.style.overflow='hidden';d.classList.toggle('closing',!open);
-d.anim=body.animate([{height:from+'px',opacity:from?1:0},{height:to+'px',opacity:to?1:0}],{duration:450,easing:'cubic-bezier(.4,0,.2,1)'});
-d.anim.onfinish=function(){d.open=open;body.style.overflow='';d.classList.remove('closing');d.anim=null;};}
-document.querySelectorAll('.ag-bloc,.ag-bio,.ag-more').forEach(function(d){d.querySelector('summary').addEventListener('click',function(e){e.preventDefault();set(d,!d.open||d.classList.contains('closing'));});});
-var b=document.querySelector('.ag-all button');b.addEventListener('click',function(){var o=b.classList.toggle('open');document.querySelectorAll('.ag-bloc,.ag-bio,.ag-more').forEach(function(d){set(d,o);});});})();
-</script>
+<script src="../js/fold.js"></script>
 <script src="../js/site.js"></script>
 </body>
 </html>

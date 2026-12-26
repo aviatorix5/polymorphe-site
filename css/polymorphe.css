@@ -1119,3 +1119,15 @@ body.ro-modal-open { overflow: hidden; }
 .ro-dyptic img, .ro-tryptic img { flex-basis: 0; flex-shrink: 1; min-width: 0; width: 0; height: auto; aspect-ratio: auto; object-fit: contain; }
 .ag-bloc.closing > summary::after { content: "+"; }
 .ag-more.closing > summary::after { content: "+"; }
+/* mise en page commune des textes */
+.ag-more summary::-webkit-details-marker { display: none; }
+.ag-prose { max-width: 680px; margin: 0 auto; }
+.ag-prose p, .ag-meta { text-transform: none; }
+.ag-prose p { font-size: 16px; line-height: 1.72; margin: 0 0 1em; letter-spacing: normal; }
+.ag-meta { text-align: center; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; opacity: .6; margin: 0 auto 28px; }
+.ro-bio-prose .ag-more { margin-top: 16px; }
+@media (max-width: 540px) {
+  .ag-page .ro-proj-title-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+  .ag-page .ro-proj-meta { text-align: left; }
+}
+.ro-tile-img.ro-tile-colour { filter: none; object-position: 50% 50%; }
