@@ -1131,3 +1131,10 @@ body.ro-modal-open { overflow: hidden; }
   .ag-page .ro-proj-meta { text-align: left; }
 }
 .ro-tile-img.ro-tile-colour { filter: none; object-position: 50% 50%; }
+/* rituel */
+.ag-after { margin-top: 40px; margin-bottom: 0; }
+.ag-after p { font-size: 14px; opacity: .75; }
+.ag-after a, .ag-card a { color: inherit; text-decoration: underline; }
+.ag-people-intro { max-width: 720px; padding: 0 var(--pad-x); }
+.ag-people-intro p { text-transform: none; letter-spacing: normal; font-size: 16px; line-height: 1.72; }
+.ag-noimg .ag-person { flex-basis: 300px; }
